@@ -17,7 +17,6 @@ class ConfirmablePasswordController extends Controller
         return view('auth.confirm-password');
     }
 
-  
     public function store(Request $request): RedirectResponse
     {
         if (! Auth::guard('web')->validate([

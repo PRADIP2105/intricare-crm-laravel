@@ -63,7 +63,7 @@ class ContactController extends Controller
                 // Get all request parameters except component and page
                 $params = $request->except('component', 'page');
                 
-                // Append the current request parameters to pagination links
+                // Appenda the current request parameters to pagination links
                 foreach ($params as $key => $value) {
                     if ($value !== null && $value !== '') {
                         $contacts->appends($key, $value);
@@ -75,7 +75,7 @@ class ContactController extends Controller
             return response()->json($contacts);
         }
 
-        // For non-AJAX requests, also append parameters to pagination links
+        // non-AJAX requests, also append parameters to pagination links
         $params = $request->except('page');
         foreach ($params as $key => $value) {
             if ($value !== null && $value !== '') {

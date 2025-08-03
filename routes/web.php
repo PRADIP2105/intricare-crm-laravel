@@ -20,7 +20,7 @@ Route::middleware('auth')->group(function () {
 
     Route::resource('contacts', \App\Http\Controllers\ContactController::class);
 
-    // Merge contacts routes
+    // Merge 
     Route::get('contacts/{contact}/merge', [\App\Http\Controllers\ContactController::class, 'showMerge'])->name('contacts.showMerge');
     Route::post('contacts/{contact}/merge', [\App\Http\Controllers\ContactController::class, 'merge'])->name('contacts.merge');
 

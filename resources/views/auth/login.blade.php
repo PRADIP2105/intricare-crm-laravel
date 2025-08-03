@@ -2,7 +2,6 @@
     <div class="max-w-lg mx-auto py-10 sm:px-6 lg:px-8 bg-white rounded-lg mt-6">
         <h2 class="text-2xl font-bold text-center text-gray-800 mb-6">Login to Your Account</h2>
 
-        <!-- Session Status -->
         <x-auth-session-status class="mb-4" :status="session('status')" />
 
         <form method="POST" action="{{ route('login') }}" class="space-y-6">
